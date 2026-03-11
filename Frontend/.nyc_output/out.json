@@ -229,7 +229,7 @@
         "loc": {
           "start": {
             "line": 5,
-            "column": 87
+            "column": 95
           },
           "end": {
             "line": 52,
@@ -627,7 +627,7 @@
     },
     "inputSourceMap": {
       "version": 3,
-      "mappings": "AAaY;AAbZ,OAAOA,WAAW;AAClB,OAAOC,eAAe;AACtB,OAAOC,YAAY;AAEnB,wBAAwBC,KAAK,EAAEC,OAAOC,OAAOC,YAAYC,MAAMC,SAASC,YAAY,GAAG;AACrF,QAAMC,gBAAgB,GAAGR,OAAOS,IAAI,IAAIT,OAAOM,OAAO,CAAC;AACvD,QAAMI,kBAAkB,GAAGV,OAAOI,UAAU,IAAIJ,OAAOO,WAAW,CAAC;AAEnE,SACE,uBAAC,SAAI,WAAWC,eACd;AAAA,2BAAC,SAAI,WAAWR,OAAOW,QACpBN;AAAAA,cACC,uBAAC,UAAK,WAAWL,OAAOY,aACtB,iCAAC,UAAD;AAAA;AAAA;AAAA;AAAA,aAAK,KADP;AAAA;AAAA;AAAA;AAAA,aAEA;AAAA,MAEF,uBAAC,UAAK,WAAWZ,OAAOE,OAAQA,mBAAhC;AAAA;AAAA;AAAA;AAAA,aAAsC;AAAA,SANxC;AAAA;AAAA;AAAA;AAAA,WAOA;AAAA,IAEA,uBAAC,SAAI,WAAWF,OAAOa,MACrB,iCAAC,SAAI,WAAWb,OAAOG,OAAQA,mBAA/B;AAAA;AAAA;AAAA;AAAA,WAAqC,KADvC;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,IAEA,uBAAC,SAAI,WAAWH,OAAOc,QACrB,iCAAC,UAAK,WAAWJ,iBAAkBN,wBAAnC;AAAA;AAAA;AAAA;AAAA,WAA8C,KADhD;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,OAhBF;AAAA;AAAA;AAAA;AAAA,SAiBA;AAEJ;AAACW,KAxBuBd;AA0BxBA,KAAKe,YAAY;AAAA,EACfd,OAAOH,UAAUkB,OAAOC;AAAAA,EACxBf,OAAOJ,UAAUkB,OAAOC;AAAAA,EACxBd,YAAYL,UAAUkB;AAAAA,EACtBZ,MAAMN,UAAUoB;AAAAA,EAChBb,SAASP,UAAUqB,MAAM,CAAC,UAAU,WAAW,WAAW,OAAO,CAAC,EAAEF;AAAAA,EACpEX,aAAaR,UAAUqB,MAAM,CAAC,SAAS,OAAO,SAAS,CAAC;AAC1D;AAEAnB,KAAKoB,eAAe;AAAA,EAClBjB,YAAY;AAAA,EACZG,aAAa;AACf;AAAE,IAAAQ;AAAAO,aAAAP,IAAA",
+      "mappings": "AAaY;AAbZ,OAAOA,WAAW;AAClB,OAAOC,eAAe;AACtB,OAAOC,YAAY;AAEnB,wBAAwBC,KAAK,EAAEC,OAAOC,OAAOC,YAAYC,MAAMC,SAASC,aAAaC,OAAO,GAAG;AAC7F,QAAMC,gBAAgB,GAAGT,OAAOU,IAAI,IAAIV,OAAOM,OAAO,CAAC;AACvD,QAAMK,kBAAkB,GAAGX,OAAOI,UAAU,IAAIJ,OAAOO,WAAW,CAAC;AAEnE,SACE,uBAAC,SAAI,WAAWE,eAAe,WAASD,QACtC;AAAA,2BAAC,SAAI,WAAWR,OAAOY,QACpBP;AAAAA,cACC,uBAAC,UAAK,WAAWL,OAAOa,aACtB,iCAAC,UAAD;AAAA;AAAA;AAAA;AAAA,aAAK,KADP;AAAA;AAAA;AAAA;AAAA,aAEA;AAAA,MAEF,uBAAC,UAAK,WAAWb,OAAOE,OAAQA,mBAAhC;AAAA;AAAA;AAAA;AAAA,aAAsC;AAAA,SANxC;AAAA;AAAA;AAAA;AAAA,WAOA;AAAA,IAEA,uBAAC,SAAI,WAAWF,OAAOc,MACrB,iCAAC,SAAI,WAAS,QAAQR,OAAO,UAAU,WAAWN,OAAOG,OAAQA,mBAAjE;AAAA;AAAA;AAAA;AAAA,WAAuE,KADzE;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,IAEA,uBAAC,SAAI,WAAWH,OAAOe,QACrB,iCAAC,UAAK,WAAWJ,iBAAkBP,wBAAnC;AAAA;AAAA;AAAA;AAAA,WAA8C,KADhD;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,OAhBF;AAAA;AAAA;AAAA;AAAA,SAiBA;AAEJ;AAACY,KAxBuBf;AA0BxBA,KAAKgB,YAAY;AAAA,EACff,OAAOH,UAAUmB,OAAOC;AAAAA,EACxBhB,OAAOJ,UAAUmB,OAAOC;AAAAA,EACxBf,YAAYL,UAAUmB;AAAAA,EACtBb,MAAMN,UAAUqB;AAAAA,EAChBd,SAASP,UAAUsB,MAAM,CAAC,UAAU,WAAW,WAAW,OAAO,CAAC,EAAEF;AAAAA,EACpEZ,aAAaR,UAAUsB,MAAM,CAAC,SAAS,OAAO,SAAS,CAAC;AAC1D;AAEApB,KAAKqB,eAAe;AAAA,EAClBlB,YAAY;AAAA,EACZG,aAAa;AACf;AAAE,IAAAS;AAAAO,aAAAP,IAAA",
       "names": [
         "React",
         "PropTypes",
@@ -639,6 +639,7 @@
         "Icon",
         "variant",
         "footerColor",
+        "dataCy",
         "cardClassName",
         "card",
         "footerClassName",
@@ -662,7 +663,7 @@
       "file": "C:/Projects/SmartSaver/Frontend/src/pages/Home/components/Card/Card.jsx"
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "9371e6a84bbd7dd98de573d148c4b8b734c525a7"
+    "hash": "6624e455a1d7b837843c1491f9a66c838c179fdf"
   },
   "C:/Projects/SmartSaver/Frontend/src/pages/Home/components/Legend/Legend.jsx": {
     "path": "C:/Projects/SmartSaver/Frontend/src/pages/Home/components/Legend/Legend.jsx",
@@ -5073,7 +5074,7 @@
     },
     "inputSourceMap": {
       "version": 3,
-      "mappings": "AAoCQ;AApCR,OAAOA,WAAW;AAClB,OAAOC,eAAe;AACtB,OAAOC,YAAY;AACnB,OAAOC,qBAAqB;AAC5B,OAAOC,sBAAsB;AAE7B,SAASC,WAAWC,MAAM;AACxB,QAAMC,aAAa;AAAA,IACjB;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IACnC;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,EAAK;AAE1C,SAAO,GAAGA,WAAWD,KAAKE,SAAS,CAAC,CAAC,KAAKF,KAAKG,YAAY,CAAC;AAC9D;AAEA,wBAAwBC,SAAS,EAAEC,OAAOC,MAAMC,SAAS,GAAG;AAC1D,QAAMC,UAAU,IAAIC,KAAKH,MAAMD,QAAQ,GAAG,CAAC;AAE3C,QAAMK,OAAOA,CAACC,MAAM;AAClBJ,gBAAYA,SAAS,EAAEF,OAAOM,EAAET,SAAS,IAAI,GAAGI,MAAMK,EAAER,YAAY,EAAE,CAAC;AAAA,EACzE;AAEA,QAAMS,SAASA,MAAM;AACnB,UAAMD,IAAI,IAAIF,KAAKD,OAAO;AAC1BG,MAAEE,SAASF,EAAET,SAAS,IAAI,CAAC;AAC3BQ,SAAKC,CAAC;AAAA,EACR;AAEA,QAAMG,SAASA,MAAM;AACnB,UAAMH,IAAI,IAAIF,KAAKD,OAAO;AAC1BG,MAAEE,SAASF,EAAET,SAAS,IAAI,CAAC;AAC3BQ,SAAKC,CAAC;AAAA,EACR;AAEA,SACE,uBAAC,SAAI,WAAWf,OAAOmB,gBACrB;AAAA,2BAAC,YAAO,WAAWnB,OAAOoB,WAAW,SAASJ,QAAQ,MAAK,UAAS,cAAW,kBAC7E,iCAAC,qBAAD;AAAA;AAAA;AAAA;AAAA,WAAgB,KADlB;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,IAEA,uBAAC,UAAK,WAAWhB,OAAOG,YAAaA,qBAAWS,OAAO,KAAvD;AAAA;AAAA;AAAA;AAAA,WAAyD;AAAA,IAEzD,uBAAC,YAAO,WAAWZ,OAAOoB,WAAW,SAASF,QAAQ,MAAK,UAAS,cAAW,cAC7E,iCAAC,sBAAD;AAAA;AAAA;AAAA;AAAA,WAAiB,KADnB;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,OATF;AAAA;AAAA;AAAA;AAAA,SAUA;AAEJ;AAACG,KAhCuBb;AAkCxBA,SAASc,YAAY;AAAA,EACnBb,OAAOV,UAAUwB,OAAOC;AAAAA,EACxBd,MAAMX,UAAUwB,OAAOC;AAAAA,EACvBb,UAAUZ,UAAU0B;AACtB;AAEAjB,SAASkB,eAAe;AAAA,EACtBf,UAAU;AACZ;AAAE,IAAAU;AAAAM,aAAAN,IAAA",
+      "mappings": "AAoCQ;AApCR,OAAOA,WAAW;AAClB,OAAOC,eAAe;AACtB,OAAOC,YAAY;AACnB,OAAOC,qBAAqB;AAC5B,OAAOC,sBAAsB;AAE7B,SAASC,WAAWC,MAAM;AACxB,QAAMC,aAAa;AAAA,IACjB;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IACnC;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,IAAO;AAAA,EAAK;AAE1C,SAAO,GAAGA,WAAWD,KAAKE,SAAS,CAAC,CAAC,KAAKF,KAAKG,YAAY,CAAC;AAC9D;AAEA,wBAAwBC,SAAS,EAAEC,OAAOC,MAAMC,SAAS,GAAG;AAC1D,QAAMC,UAAU,IAAIC,KAAKH,MAAMD,QAAQ,GAAG,CAAC;AAE3C,QAAMK,OAAOA,CAACC,MAAM;AAClBJ,gBAAYA,SAAS,EAAEF,OAAOM,EAAET,SAAS,IAAI,GAAGI,MAAMK,EAAER,YAAY,EAAE,CAAC;AAAA,EACzE;AAEA,QAAMS,SAASA,MAAM;AACnB,UAAMD,IAAI,IAAIF,KAAKD,OAAO;AAC1BG,MAAEE,SAASF,EAAET,SAAS,IAAI,CAAC;AAC3BQ,SAAKC,CAAC;AAAA,EACR;AAEA,QAAMG,SAASA,MAAM;AACnB,UAAMH,IAAI,IAAIF,KAAKD,OAAO;AAC1BG,MAAEE,SAASF,EAAET,SAAS,IAAI,CAAC;AAC3BQ,SAAKC,CAAC;AAAA,EACR;AAEA,SACE,uBAAC,SAAI,WAAWf,OAAOmB,gBACrB;AAAA,2BAAC,YAAO,WAAWnB,OAAOoB,WAAW,WAAQ,cAAa,SAASJ,QAAQ,MAAK,UAAS,cAAW,kBAClG,iCAAC,qBAAD;AAAA;AAAA;AAAA;AAAA,WAAgB,KADlB;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,IAEA,uBAAC,UAAK,WAAWhB,OAAOG,YAAaA,qBAAWS,OAAO,KAAvD;AAAA;AAAA;AAAA;AAAA,WAAyD;AAAA,IAEzD,uBAAC,YAAO,WAAWZ,OAAOoB,WAAW,WAAQ,cAAa,SAASF,QAAQ,MAAK,UAAS,cAAW,cAClG,iCAAC,sBAAD;AAAA;AAAA;AAAA;AAAA,WAAiB,KADnB;AAAA;AAAA;AAAA;AAAA,WAEA;AAAA,OATF;AAAA;AAAA;AAAA;AAAA,SAUA;AAEJ;AAACG,KAhCuBb;AAkCxBA,SAASc,YAAY;AAAA,EACnBb,OAAOV,UAAUwB,OAAOC;AAAAA,EACxBd,MAAMX,UAAUwB,OAAOC;AAAAA,EACvBb,UAAUZ,UAAU0B;AACtB;AAEAjB,SAASkB,eAAe;AAAA,EACtBf,UAAU;AACZ;AAAE,IAAAU;AAAAM,aAAAN,IAAA",
       "names": [
         "React",
         "PropTypes",
@@ -5113,7 +5114,7 @@
       "file": "C:/Projects/SmartSaver/Frontend/src/pages/Home/components/MonthNav/MonthNav.jsx"
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "fe32f79e5685e16909b088abd06f5a69e8305a25"
+    "hash": "24a6a868d06da066cde3e7a806d2b5c2e03423f0"
   },
   "C:/Projects/SmartSaver/Frontend/src/assets/icons/PaymentIcon.jsx": {
     "path": "C:/Projects/SmartSaver/Frontend/src/assets/icons/PaymentIcon.jsx",
@@ -9671,197 +9672,197 @@
           "column": 2
         },
         "end": {
-          "line": 220,
+          "line": 222,
           "column": 11
         }
       },
       "27": {
         "start": {
-          "line": 151,
+          "line": 153,
           "column": 45
         },
         "end": {
-          "line": 151,
+          "line": 153,
           "column": 74
         }
       },
       "28": {
         "start": {
-          "line": 222,
+          "line": 224,
           "column": 0
         },
         "end": {
-          "line": 224,
+          "line": 226,
           "column": 3
         }
       },
       "29": {
         "start": {
-          "line": 223,
+          "line": 225,
           "column": 2
         },
         "end": {
-          "line": 223,
+          "line": 225,
           "column": 33
         }
       },
       "30": {
         "start": {
-          "line": 225,
+          "line": 227,
           "column": 0
         },
         "end": {
-          "line": 225,
+          "line": 227,
           "column": 10
         }
       },
       "31": {
         "start": {
-          "line": 227,
+          "line": 229,
           "column": 0
         },
         "end": {
-          "line": 227,
+          "line": 229,
           "column": 25
         }
       },
       "32": {
         "start": {
-          "line": 229,
+          "line": 231,
           "column": 20
         },
         "end": {
-          "line": 229,
+          "line": 231,
           "column": 97
         }
       },
       "33": {
         "start": {
-          "line": 230,
+          "line": 232,
           "column": 0
         },
         "end": {
-          "line": 244,
+          "line": 246,
           "column": 1
         }
       },
       "34": {
         "start": {
-          "line": 231,
+          "line": 233,
           "column": 2
         },
         "end": {
-          "line": 235,
+          "line": 237,
           "column": 3
         }
       },
       "35": {
         "start": {
-          "line": 232,
+          "line": 234,
           "column": 4
         },
         "end": {
-          "line": 234,
+          "line": 236,
           "column": 6
         }
       },
       "36": {
         "start": {
-          "line": 236,
+          "line": 238,
           "column": 2
         },
         "end": {
-          "line": 243,
+          "line": 245,
           "column": 5
         }
       },
       "37": {
         "start": {
-          "line": 237,
+          "line": 239,
           "column": 4
         },
         "end": {
-          "line": 237,
+          "line": 239,
           "column": 125
         }
       },
       "38": {
         "start": {
-          "line": 238,
+          "line": 240,
           "column": 4
         },
         "end": {
-          "line": 242,
+          "line": 244,
           "column": 7
         }
       },
       "39": {
         "start": {
-          "line": 239,
+          "line": 241,
           "column": 6
         },
         "end": {
-          "line": 239,
+          "line": 241,
           "column": 31
         }
       },
       "40": {
         "start": {
-          "line": 239,
+          "line": 241,
           "column": 24
         },
         "end": {
-          "line": 239,
+          "line": 241,
           "column": 31
         }
       },
       "41": {
         "start": {
-          "line": 240,
+          "line": 242,
           "column": 32
         },
         "end": {
-          "line": 240,
+          "line": 242,
           "column": 174
         }
       },
       "42": {
         "start": {
-          "line": 241,
+          "line": 243,
           "column": 6
         },
         "end": {
-          "line": 241,
+          "line": 243,
           "column": 75
         }
       },
       "43": {
         "start": {
-          "line": 241,
+          "line": 243,
           "column": 29
         },
         "end": {
-          "line": 241,
+          "line": 243,
           "column": 75
         }
       },
       "44": {
         "start": {
-          "line": 246,
+          "line": 248,
           "column": 2
         },
         "end": {
-          "line": 246,
+          "line": 248,
           "column": 104
         }
       },
       "45": {
         "start": {
-          "line": 249,
+          "line": 251,
           "column": 2
         },
         "end": {
-          "line": 249,
+          "line": 251,
           "column": 62
         }
       }
@@ -9885,7 +9886,7 @@
             "column": 31
           },
           "end": {
-            "line": 221,
+            "line": 223,
             "column": 1
           }
         },
@@ -9943,145 +9944,145 @@
         "name": "(anonymous_3)",
         "decl": {
           "start": {
-            "line": 151,
+            "line": 153,
             "column": 24
           },
           "end": {
-            "line": 151,
+            "line": 153,
             "column": 25
           }
         },
         "loc": {
           "start": {
-            "line": 151,
+            "line": 153,
             "column": 45
           },
           "end": {
-            "line": 151,
+            "line": 153,
             "column": 74
           }
         },
-        "line": 151
+        "line": 153
       },
       "4": {
         "name": "(anonymous_4)",
         "decl": {
           "start": {
-            "line": 222,
+            "line": 224,
             "column": 48
           },
           "end": {
-            "line": 222,
+            "line": 224,
             "column": 49
           }
         },
         "loc": {
           "start": {
-            "line": 222,
+            "line": 224,
             "column": 59
           },
           "end": {
-            "line": 224,
+            "line": 226,
             "column": 1
           }
         },
-        "line": 222
+        "line": 224
       },
       "5": {
         "name": "(anonymous_5)",
         "decl": {
           "start": {
-            "line": 236,
+            "line": 238,
             "column": 52
           },
           "end": {
-            "line": 236,
+            "line": 238,
             "column": 53
           }
         },
         "loc": {
           "start": {
-            "line": 236,
+            "line": 238,
             "column": 72
           },
           "end": {
-            "line": 243,
+            "line": 245,
             "column": 3
           }
         },
-        "line": 236
+        "line": 238
       },
       "6": {
         "name": "(anonymous_6)",
         "decl": {
           "start": {
-            "line": 238,
+            "line": 240,
             "column": 27
           },
           "end": {
-            "line": 238,
+            "line": 240,
             "column": 28
           }
         },
         "loc": {
           "start": {
-            "line": 238,
+            "line": 240,
             "column": 44
           },
           "end": {
-            "line": 242,
+            "line": 244,
             "column": 5
           }
         },
-        "line": 238
+        "line": 240
       },
       "7": {
         "name": "$RefreshReg$",
         "decl": {
           "start": {
-            "line": 245,
+            "line": 247,
             "column": 9
           },
           "end": {
-            "line": 245,
+            "line": 247,
             "column": 21
           }
         },
         "loc": {
           "start": {
-            "line": 245,
+            "line": 247,
             "column": 32
           },
           "end": {
-            "line": 247,
+            "line": 249,
             "column": 1
           }
         },
-        "line": 245
+        "line": 247
       },
       "8": {
         "name": "$RefreshSig$",
         "decl": {
           "start": {
-            "line": 248,
+            "line": 250,
             "column": 9
           },
           "end": {
-            "line": 248,
+            "line": 250,
             "column": 21
           }
         },
         "loc": {
           "start": {
-            "line": 248,
+            "line": 250,
             "column": 24
           },
           "end": {
-            "line": 250,
+            "line": 252,
             "column": 1
           }
         },
-        "line": 248
+        "line": 250
       }
     },
     "branchMap": {
@@ -10354,11 +10355,11 @@
       "8": {
         "loc": {
           "start": {
-            "line": 67,
+            "line": 68,
             "column": 22
           },
           "end": {
-            "line": 67,
+            "line": 68,
             "column": 52
           }
         },
@@ -10366,35 +10367,35 @@
         "locations": [
           {
             "start": {
-              "line": 67,
+              "line": 68,
               "column": 36
             },
             "end": {
-              "line": 67,
+              "line": 68,
               "column": 47
             }
           },
           {
             "start": {
-              "line": 67,
+              "line": 68,
               "column": 50
             },
             "end": {
-              "line": 67,
+              "line": 68,
               "column": 52
             }
           }
         ],
-        "line": 67
+        "line": 68
       },
       "9": {
         "loc": {
           "start": {
-            "line": 86,
+            "line": 88,
             "column": 22
           },
           "end": {
-            "line": 86,
+            "line": 88,
             "column": 53
           }
         },
@@ -10402,35 +10403,35 @@
         "locations": [
           {
             "start": {
-              "line": 86,
+              "line": 88,
               "column": 37
             },
             "end": {
-              "line": 86,
+              "line": 88,
               "column": 48
             }
           },
           {
             "start": {
-              "line": 86,
+              "line": 88,
               "column": 51
             },
             "end": {
-              "line": 86,
+              "line": 88,
               "column": 53
             }
           }
         ],
-        "line": 86
+        "line": 88
       },
       "10": {
         "loc": {
           "start": {
-            "line": 176,
+            "line": 178,
             "column": 57
           },
           "end": {
-            "line": 176,
+            "line": 178,
             "column": 95
           }
         },
@@ -10438,35 +10439,35 @@
         "locations": [
           {
             "start": {
-              "line": 176,
+              "line": 178,
               "column": 57
             },
             "end": {
-              "line": 176,
+              "line": 178,
               "column": 89
             }
           },
           {
             "start": {
-              "line": 176,
+              "line": 178,
               "column": 93
             },
             "end": {
-              "line": 176,
+              "line": 178,
               "column": 95
             }
           }
         ],
-        "line": 176
+        "line": 178
       },
       "11": {
         "loc": {
           "start": {
-            "line": 190,
+            "line": 192,
             "column": 16
           },
           "end": {
-            "line": 190,
+            "line": 192,
             "column": 44
           }
         },
@@ -10474,35 +10475,35 @@
         "locations": [
           {
             "start": {
-              "line": 190,
+              "line": 192,
               "column": 16
             },
             "end": {
-              "line": 190,
+              "line": 192,
               "column": 38
             }
           },
           {
             "start": {
-              "line": 190,
+              "line": 192,
               "column": 42
             },
             "end": {
-              "line": 190,
+              "line": 192,
               "column": 44
             }
           }
         ],
-        "line": 190
+        "line": 192
       },
       "12": {
         "loc": {
           "start": {
-            "line": 191,
+            "line": 193,
             "column": 28
           },
           "end": {
-            "line": 191,
+            "line": 193,
             "column": 170
           }
         },
@@ -10510,35 +10511,35 @@
         "locations": [
           {
             "start": {
-              "line": 191,
+              "line": 193,
               "column": 28
             },
             "end": {
-              "line": 191,
+              "line": 193,
               "column": 165
             }
           },
           {
             "start": {
-              "line": 191,
+              "line": 193,
               "column": 169
             },
             "end": {
-              "line": 191,
+              "line": 193,
               "column": 170
             }
           }
         ],
-        "line": 191
+        "line": 193
       },
       "13": {
         "loc": {
           "start": {
-            "line": 191,
+            "line": 193,
             "column": 51
           },
           "end": {
-            "line": 191,
+            "line": 193,
             "column": 96
           }
         },
@@ -10546,35 +10547,35 @@
         "locations": [
           {
             "start": {
-              "line": 191,
+              "line": 193,
               "column": 51
             },
             "end": {
-              "line": 191,
+              "line": 193,
               "column": 91
             }
           },
           {
             "start": {
-              "line": 191,
+              "line": 193,
               "column": 95
             },
             "end": {
-              "line": 191,
+              "line": 193,
               "column": 96
             }
           }
         ],
-        "line": 191
+        "line": 193
       },
       "14": {
         "loc": {
           "start": {
-            "line": 191,
+            "line": 193,
             "column": 102
           },
           "end": {
-            "line": 191,
+            "line": 193,
             "column": 147
           }
         },
@@ -10582,35 +10583,35 @@
         "locations": [
           {
             "start": {
-              "line": 191,
+              "line": 193,
               "column": 102
             },
             "end": {
-              "line": 191,
+              "line": 193,
               "column": 142
             }
           },
           {
             "start": {
-              "line": 191,
+              "line": 193,
               "column": 146
             },
             "end": {
-              "line": 191,
+              "line": 193,
               "column": 147
             }
           }
         ],
-        "line": 191
+        "line": 193
       },
       "15": {
         "loc": {
           "start": {
-            "line": 192,
+            "line": 194,
             "column": 16
           },
           "end": {
-            "line": 192,
+            "line": 194,
             "column": 48
           }
         },
@@ -10618,35 +10619,35 @@
         "locations": [
           {
             "start": {
-              "line": 192,
+              "line": 194,
               "column": 16
             },
             "end": {
-              "line": 192,
+              "line": 194,
               "column": 42
             }
           },
           {
             "start": {
-              "line": 192,
+              "line": 194,
               "column": 46
             },
             "end": {
-              "line": 192,
+              "line": 194,
               "column": 48
             }
           }
         ],
-        "line": 192
+        "line": 194
       },
       "16": {
         "loc": {
           "start": {
-            "line": 229,
+            "line": 231,
             "column": 20
           },
           "end": {
-            "line": 229,
+            "line": 231,
             "column": 97
           }
         },
@@ -10654,35 +10655,35 @@
         "locations": [
           {
             "start": {
-              "line": 229,
+              "line": 231,
               "column": 20
             },
             "end": {
-              "line": 229,
+              "line": 231,
               "column": 60
             }
           },
           {
             "start": {
-              "line": 229,
+              "line": 231,
               "column": 64
             },
             "end": {
-              "line": 229,
+              "line": 231,
               "column": 97
             }
           }
         ],
-        "line": 229
+        "line": 231
       },
       "17": {
         "loc": {
           "start": {
-            "line": 230,
+            "line": 232,
             "column": 0
           },
           "end": {
-            "line": 244,
+            "line": 246,
             "column": 1
           }
         },
@@ -10690,11 +10691,11 @@
         "locations": [
           {
             "start": {
-              "line": 230,
+              "line": 232,
               "column": 0
             },
             "end": {
-              "line": 244,
+              "line": 246,
               "column": 1
             }
           },
@@ -10703,16 +10704,16 @@
             "end": {}
           }
         ],
-        "line": 230
+        "line": 232
       },
       "18": {
         "loc": {
           "start": {
-            "line": 230,
+            "line": 232,
             "column": 4
           },
           "end": {
-            "line": 230,
+            "line": 232,
             "column": 35
           }
         },
@@ -10720,35 +10721,35 @@
         "locations": [
           {
             "start": {
-              "line": 230,
+              "line": 232,
               "column": 4
             },
             "end": {
-              "line": 230,
+              "line": 232,
               "column": 19
             }
           },
           {
             "start": {
-              "line": 230,
+              "line": 232,
               "column": 23
             },
             "end": {
-              "line": 230,
+              "line": 232,
               "column": 35
             }
           }
         ],
-        "line": 230
+        "line": 232
       },
       "19": {
         "loc": {
           "start": {
-            "line": 231,
+            "line": 233,
             "column": 2
           },
           "end": {
-            "line": 235,
+            "line": 237,
             "column": 3
           }
         },
@@ -10756,11 +10757,11 @@
         "locations": [
           {
             "start": {
-              "line": 231,
+              "line": 233,
               "column": 2
             },
             "end": {
-              "line": 235,
+              "line": 237,
               "column": 3
             }
           },
@@ -10769,16 +10770,16 @@
             "end": {}
           }
         ],
-        "line": 231
+        "line": 233
       },
       "20": {
         "loc": {
           "start": {
-            "line": 239,
+            "line": 241,
             "column": 6
           },
           "end": {
-            "line": 239,
+            "line": 241,
             "column": 31
           }
         },
@@ -10786,11 +10787,11 @@
         "locations": [
           {
             "start": {
-              "line": 239,
+              "line": 241,
               "column": 6
             },
             "end": {
-              "line": 239,
+              "line": 241,
               "column": 31
             }
           },
@@ -10799,16 +10800,16 @@
             "end": {}
           }
         ],
-        "line": 239
+        "line": 241
       },
       "21": {
         "loc": {
           "start": {
-            "line": 241,
+            "line": 243,
             "column": 6
           },
           "end": {
-            "line": 241,
+            "line": 243,
             "column": 75
           }
         },
@@ -10816,11 +10817,11 @@
         "locations": [
           {
             "start": {
-              "line": 241,
+              "line": 243,
               "column": 6
             },
             "end": {
-              "line": 241,
+              "line": 243,
               "column": 75
             }
           },
@@ -10829,7 +10830,7 @@
             "end": {}
           }
         ],
-        "line": 241
+        "line": 243
       }
     },
     "s": {
@@ -10982,7 +10983,7 @@
     },
     "inputSourceMap": {
       "version": 3,
-      "mappings": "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",
+      "mappings": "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",
       "names": [
         "React",
         "useEffect",
@@ -11057,6 +11058,6 @@
       "file": "C:/Projects/SmartSaver/Frontend/src/pages/Home/Home.jsx"
     },
     "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
-    "hash": "c9e412ae73a9a3d82050a86913ffe6b07eb7c56d"
+    "hash": "9b0ea516172d43ccd8a6ef16f9d63fdb18225e8c"
   }
 }

@@ -30,7 +30,7 @@ export default function WalletsPiChart({
             cx="50%"        
             cy="50%"        
             innerRadius={70} 
-            outerRadius={90}
+            outerRadius={85}
             fill="#8884d8"   
               >
                 {data.map((entry, index) => (

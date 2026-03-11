@@ -41,30 +41,25 @@ export default function Goals() {
       }));
       setWallets(formattedWallets);
 
-      const walletBalanceMap = formattedWallets.reduce((acc, wallet) => {
-        acc[wallet.id] = wallet.balance;
-        return acc;
-      }, {});
-
       const goalsRes = await authFetch("http://localhost:8080/api/goals");
       if (!goalsRes.ok) throw new Error("Не вдалося завантажити цілі");
       const goalsData = await goalsRes.json();
 
       const formattedGoals = goalsData.map((g) => {
         const targetWalletIdStr = g.wallet_id.toString();
-        const currentProgress = walletBalanceMap[targetWalletIdStr] || 0;
+        const savedAmount = Number(g.saved_amount ?? 0);
 
         return {
           id: g.id.toString(),
           title: g.title,
           subtitle: g.subtitle || g.note || "",
           note: g.note || "",
-          current: currentProgress,
+          current: savedAmount,
           target: Number(g.target_amount),
           walletId: targetWalletIdStr,
           walletLabel: g.wallet_name,
           deadline: g.due_date,
-          checked: currentProgress >= Number(g.target_amount),
+          checked: savedAmount >= Number(g.target_amount),
         };
       });
 
