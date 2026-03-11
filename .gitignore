@@ -5,3 +5,4 @@ Backend/node_modules/
 Tests/node_modules/
 Frontend/instrumented/
 .env
+node_modules/
